@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Generator Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<div class="container">
+
+  <h2 style="text-align:center;">Password Generator</h2>
+
+  <!-- LENGTH -->
+  <div class="field">
+    <label>Password Length: <span id="lenValue">20</span></label>
+
+    <div class="length-control">
+      <input type="range" id="lengthRange" min="6" max="32" value="20">
+      <input type="number" id="length" min="6" max="32" value="20">
+    </div>
+  </div>
+
+  <!-- OPTIONS -->
+  <div class="options">
+    <label><input type="checkbox" id="uppercase" checked> Uppercase</label>
+    <label><input type="checkbox" id="numbers" checked> Numbers</label>
+    <label><input type="checkbox" id="symbols" checked> Symbols</label>
+    <label><input type="checkbox" id="prefixEnabled"> Prefix</label>
+  </div>
+
+  <div class="prefix-field">
+    
+    <input type="text" id="prefixText" class="prefix-input hidden" placeholder="Enter prefix to add to password">
+  </div>
+
+  <!-- GENERATE (FULL WIDTH GREEN) -->
+  <button id="generate">Generate Password</button>
+
+  <!-- RESULT + COPY (ONE LINE) -->
+  <div class="action-row">
+
+    <input type="text" id="result" readonly placeholder="Generated password">
+
+    <button id="copy">Copy</button>
+
+  </div>
+
+  <div class="strength-container">
+    <div class="strength-meter" aria-hidden="true">
+      <div id="strengthBar" class="strength-bar"></div>
+    </div>
+    <div id="strengthText" class="strength-text">Strength: N/A</div>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="history-header">
+    <h3 id="historyTitle">History</h3>
+    <button id="themeToggle">sss</button>
+  </div>
+
+  <div id="history" class="history-box"></div>
+
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
